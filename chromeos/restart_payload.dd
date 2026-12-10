@@ -1,0 +1,5 @@
+REM Chromebook Restart / Triggered Kernel Panic
+DELAY 2000
+ALT MK_VOLUP X
+DELAY 500
+ALT MK_VOLUP X
